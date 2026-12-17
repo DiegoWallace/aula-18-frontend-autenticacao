@@ -1,0 +1,78 @@
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  padding: 1rem 1rem 0.25rem;
+  line-height: 1.4;
+  min-height: 3rem;
+  color: #172033;
+}
+
+.card p {
+  padding: 0 1rem;
+  color: #64748b;
+  margin-bottom: 1rem;
+}
+
+.btn-acoes {
+  display: flex;
+  gap: 0.7rem;
+  padding: 0 1rem 1rem;
+  margin-top: auto;
+}
+
+.btn-acoes a {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  background: #0548ae;
+  color: white;
+  padding: 0.7rem;
+  border-radius: 7px;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.btn-acoes a:hover {
+  background: #033580;
+}
+
+.btn-acoes button {
+  flex: 1;
+  border: none;
+  cursor: pointer;
+  background: #dc2626;
+  color: white;
+  border-radius: 7px;
+  padding: 0.7rem;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.btn-acoes button:hover {
+  background: #991b1b;
+}
